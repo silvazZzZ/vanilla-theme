@@ -1,7 +1,7 @@
 # Vanilla Theme
 
 <p align="center">
-  <img src="icon.png" alt="Vanilla Theme icon" width="80">
+  <img src="images/vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
 </p>
 
 <h1 align="center">Vanilla Theme</h1>
@@ -47,7 +47,7 @@ The palette was designed to maintain visual consistency while providing enough c
 | Color | Hex | Usage |
 |:--|:--|:--|
 | Black | `#0A0909` | Editor background |
-| White | `#FEFEFE` | Foreground and code |
+| White Vanilla | `#FEFEFE` | Foreground and code |
 | Red | `#E85B5B` | Keywords |
 | Gray | `#8F8482` | Comments |
 | Salmon | `#ED956F` | Strings |
