@@ -1,53 +1,65 @@
-# Vanilla Theme.
-
-Um tema escuro minimalista, criado para oferecer clareza, equilíbrio e conforto durante a programação.
+# Vanilla Theme
 
 <p align="center">
-  <img src="images/preview.png" alt="Prévia do tema" width="100%">
+  <img src="icon.png" alt="Vanilla Theme icon" width="80">
 </p>
 
-## Sobre
-
-Vanilla nasceu de uma ideia simples: o editor deve proporcionar um ambiente agradável, sem competir pela sua atenção.
-
-Com uma paleta cuidadosamente selecionada, contrastes sutis e cores de sintaxe equilibradas, o tema busca tornar a experiência de programação mais limpa, confortável e consistente.
-
-Sem distrações desnecessárias. Apenas código.
-
-## Prévia
+<h1 align="center">Vanilla Theme</h1>
 
 <p align="center">
-  <img src="images/preview.png" alt="Prévia do tema" width="100%">
+  A minimal dark theme for Visual Studio Code.
+  <br>
+  Designed for clarity, consistency, and comfortable coding.
 </p>
 
-## Paleta de cores
+<p align="center">
+  <img src="screenshot.png" alt="Vanilla Theme preview" width="850">
+</p>
 
-A identidade visual começa com um fundo profundo, próximo ao preto, acompanhado por tons cuidadosamente escolhidos para manter a hierarquia visual.
-
-| Elemento | Cor |
-|---|---|
-| Fundo do editor | `#0A0909` |
-
-## Instalação
-
-1. Abra o **Visual Studio Code**.
-2. Acesse a aba de extensões (`Ctrl + Shift + X`).
-3. Pesquise por `Vanilla Theme`.
-4. Clique em **Instalar**.
-5. Abra a Paleta de Comandos (`Ctrl + Shift + P`).
-6. Selecione **Preferências: Tema de Cores**.
-7. Escolha `Vanilla Theme`.
-
-## Filosofia
-
-Feito para não atrapalhar.
-
-A proposta é oferecer uma experiência visual confortável durante longas sessões de programação, com uma interface discreta, sintaxe legível e uma paleta equilibrada.
-
-Cada cor tem seu propósito. Nada disputa sua atenção.
+<p align="center">
+  <a href="#installation">Installation</a>
+  ·
+  <a href="#color-palette">Color Palette</a>
+  ·
+  <a href="#contributing">Contributing</a>
+</p>
 
 ---
 
-<p align="center">
-  Feito com cuidado para quem aprecia a simplicidade.
-</p>
+## Overview
+
+Vanilla is a carefully crafted dark theme for Visual Studio Code, built around simplicity and readability.
+
+With a deep, neutral background and a balanced color palette, it provides a distraction-free environment that keeps your focus where it belongs: on your code.
+
+## Installation
+
+1. Open Visual Studio Code.
+2. Navigate to the Extensions view (`Ctrl + Shift + X`).
+3. Search for **Vanilla Theme**.
+4. Click **Install**.
+5. Open the Color Theme selector (`Ctrl + K`, `Ctrl + T`) and choose **Vanilla Theme**.
+
+## Color Palette
+
+The palette was designed to maintain visual consistency while providing enough contrast to distinguish different syntax elements.
+
+| Color | Hex | Usage |
+|:--|:--|:--|
+| Black | `#0A0909` | Editor background |
+| White | `#FEFEFE` | Foreground and code |
+| Red | `#E85B5B` | Keywords |
+| Gray | `#8F8482` | Comments |
+| Salmon | `#ED956F` | Strings |
+| Blue | `#7BB0FF` | Methods, parameters and numbers |
+| Yellow | `#FFBB00` | Classes and types |
+
+## Contributing
+
+Suggestions, bug reports, and contributions are always welcome.
+
+If you find an issue or have an idea to improve Vanilla Theme, feel free to open an issue or submit a pull request.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
