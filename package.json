@@ -3,6 +3,12 @@
   "displayName": "Vanilla Theme",
   "description": "A minimal dark theme designed for clarity, balance, and comfortable coding.",
   "version": "0.0.1",
+  "publisher": "silvazZzZ",
+  "icon": "vanilla-theme-icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/silvazZzZ/vanilla-theme"
+  },
   "engines": {
     "vscode": "^1.150.0"
   },

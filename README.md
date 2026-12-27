@@ -1,7 +1,7 @@
 # Vanilla Theme
 
 <p align="center">
-  <img src="images/vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
+  <img src="vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
 </p>
 
 <h1 align="center">Vanilla Theme</h1>
