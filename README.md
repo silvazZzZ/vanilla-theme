@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshot.png" alt="Vanilla Theme preview" width="850">
+  <img src="images/preview.png" alt="Vanilla Theme preview" width="850">
 </p>
 
 <p align="center">
