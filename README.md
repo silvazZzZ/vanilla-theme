@@ -1,5 +1,3 @@
-# Vanilla Theme
-
 <p align="center">
   <img src="vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
 </p>
