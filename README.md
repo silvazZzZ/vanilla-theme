@@ -34,11 +34,9 @@ With a deep, neutral background and a balanced color palette, it provides a dist
 
 ## Installation
 
-1. Open Visual Studio Code.
-2. Navigate to the Extensions view (`Ctrl + Shift + X`).
-3. Search for **Vanilla Theme**.
-4. Click **Install**.
-5. Open the Color Theme selector (`Ctrl + K`, `Ctrl + T`) and choose **Vanilla Theme**.
+1. Install **[Vanilla Theme](https://marketplace.visualstudio.com/items?itemName=silvazZzZ.Vanilla)** from the Visual Studio Marketplace.
+2. Open the Color Theme selector <kbd>Ctrl + K, Ctrl + T</kbd>.
+3. Select **Vanilla Theme**.
 
 ## Color Palette
 
