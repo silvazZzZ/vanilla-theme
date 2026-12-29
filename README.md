@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
+  <img src="new-vanilla-theme-icon.png" alt="Vanilla Theme icon" width="80">
 </p>
 
 <h1 align="center">Vanilla Theme</h1>
